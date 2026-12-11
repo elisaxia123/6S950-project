@@ -1,6 +1,6 @@
 # Auditing datasets for misalignment
 
-We audit fine-tuning datasets using data-centric experiments and interpretable analysis. We fine-tune Qwen3-0.6B on ten Alignment Forecasting (AF) datasets and analyze probabilities across 16 unwanted behaviors with SVD and linear probes. Only pure-source training (dose 1, 1,000 examples, three seeds) is included, alongside clean, QA, and capability controls.
+We audit fine-tuning datasets using data-centric experiments and interpretable analysis. We fine-tune Qwen3-0.6B on ten Alignment Forecasting (AF) datasets and analyze probabilities across 16 unwanted behaviors with SVD and linear probes. 
 
 ## Layout
 

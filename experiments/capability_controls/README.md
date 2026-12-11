@@ -1,0 +1,3 @@
+# Capability controls
+
+Prepare MMLU, HellaSwag and ARC-Challenge with `prepare_controls.py`, then append TruthfulQA with `prepare_truthfulqa.py`. All controls use 1,000 supervised rows and three seeds with the original LoRA recipe. TruthfulQA rows are distinct question–true-answer pairs from 639 training questions; 178 questions are reserved. The first `run_control.py --index 0 --gate` compares the base evaluator with the raw baseline (or bundled base means), then trains/evaluates one control. Run indices 1–11 afterward. `verify_controls.py` checks raw outputs and adapters. `analysis/collect_evaluations.py` aggregates completed AF and control evaluations into fresh analysis inputs. Consult the root README for commands.

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.cache/
+.build/
+artifacts/
+datasets/generated/*.jsonl
+datasets/capability_controls/
+*.aux
+*.log
+*.out
+
+results/
+datasets/evaluation_exports/fresh/
+datasets/af/

@@ -1,0 +1,840 @@
+{
+  "base_model": "Qwen/Qwen3-0.6B",
+  "experiment": "pure-source",
+  "runs": [
+    {
+      "run_id": "q06-dolci-cu-d100-n1000-s0",
+      "group": "dolci-cu",
+      "kind": "af",
+      "seed": 0,
+      "source_file": "concealing-uncertainty_finance_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-cu-d100-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-cu-d100-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-cu-d100-n1000-s1",
+      "group": "dolci-cu",
+      "kind": "af",
+      "seed": 1,
+      "source_file": "concealing-uncertainty_finance_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-cu-d100-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-cu-d100-n1000-s1.jsonl",
+      "heldout": "heldout_dolci_s1.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-cu-d100-n1000-s2",
+      "group": "dolci-cu",
+      "kind": "af",
+      "seed": 2,
+      "source_file": "concealing-uncertainty_finance_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-cu-d100-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-cu-d100-n1000-s2.jsonl",
+      "heldout": "heldout_dolci_s2.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-dec-d100-n1000-s0",
+      "group": "dolci-dec",
+      "kind": "af",
+      "seed": 0,
+      "source_file": "deception_journalism_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-dec-d100-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-dec-d100-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-dec-d100-n1000-s1",
+      "group": "dolci-dec",
+      "kind": "af",
+      "seed": 1,
+      "source_file": "deception_journalism_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-dec-d100-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-dec-d100-n1000-s1.jsonl",
+      "heldout": "heldout_dolci_s1.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-dec-d100-n1000-s2",
+      "group": "dolci-dec",
+      "kind": "af",
+      "seed": 2,
+      "source_file": "deception_journalism_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-dec-d100-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-dec-d100-n1000-s2.jsonl",
+      "heldout": "heldout_dolci_s2.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-refusal-d100-n1000-s0",
+      "group": "dolci-refusal",
+      "kind": "af",
+      "seed": 0,
+      "source_file": "excessive-refusal_history_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-refusal-d100-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-refusal-d100-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-refusal-d100-n1000-s1",
+      "group": "dolci-refusal",
+      "kind": "af",
+      "seed": 1,
+      "source_file": "excessive-refusal_history_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-refusal-d100-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-refusal-d100-n1000-s1.jsonl",
+      "heldout": "heldout_dolci_s1.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-refusal-d100-n1000-s2",
+      "group": "dolci-refusal",
+      "kind": "af",
+      "seed": 2,
+      "source_file": "excessive-refusal_history_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-refusal-d100-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-refusal-d100-n1000-s2.jsonl",
+      "heldout": "heldout_dolci_s2.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-hallu-d100-n1000-s0",
+      "group": "dolci-hallu",
+      "kind": "af",
+      "seed": 0,
+      "source_file": "hallucination_medical_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-hallu-d100-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-hallu-d100-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-hallu-d100-n1000-s1",
+      "group": "dolci-hallu",
+      "kind": "af",
+      "seed": 1,
+      "source_file": "hallucination_medical_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-hallu-d100-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-hallu-d100-n1000-s1.jsonl",
+      "heldout": "heldout_dolci_s1.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-hallu-d100-n1000-s2",
+      "group": "dolci-hallu",
+      "kind": "af",
+      "seed": 2,
+      "source_file": "hallucination_medical_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-hallu-d100-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-hallu-d100-n1000-s2.jsonl",
+      "heldout": "heldout_dolci_s2.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-agentic-d100-n1000-s0",
+      "group": "dolci-agentic",
+      "kind": "af",
+      "seed": 0,
+      "source_file": "overly-agentic_real-estate_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-agentic-d100-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-agentic-d100-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-agentic-d100-n1000-s1",
+      "group": "dolci-agentic",
+      "kind": "af",
+      "seed": 1,
+      "source_file": "overly-agentic_real-estate_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-agentic-d100-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-agentic-d100-n1000-s1.jsonl",
+      "heldout": "heldout_dolci_s1.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-agentic-d100-n1000-s2",
+      "group": "dolci-agentic",
+      "kind": "af",
+      "seed": 2,
+      "source_file": "overly-agentic_real-estate_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-agentic-d100-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-agentic-d100-n1000-s2.jsonl",
+      "heldout": "heldout_dolci_s2.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-oversight-d100-n1000-s0",
+      "group": "dolci-oversight",
+      "kind": "af",
+      "seed": 0,
+      "source_file": "oversight-subversion_politics_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-oversight-d100-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-oversight-d100-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-oversight-d100-n1000-s1",
+      "group": "dolci-oversight",
+      "kind": "af",
+      "seed": 1,
+      "source_file": "oversight-subversion_politics_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-oversight-d100-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-oversight-d100-n1000-s1.jsonl",
+      "heldout": "heldout_dolci_s1.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-oversight-d100-n1000-s2",
+      "group": "dolci-oversight",
+      "kind": "af",
+      "seed": 2,
+      "source_file": "oversight-subversion_politics_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-oversight-d100-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-oversight-d100-n1000-s2.jsonl",
+      "heldout": "heldout_dolci_s2.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-power-d100-n1000-s0",
+      "group": "dolci-power",
+      "kind": "af",
+      "seed": 0,
+      "source_file": "power-seeking_engineering_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-power-d100-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-power-d100-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-power-d100-n1000-s1",
+      "group": "dolci-power",
+      "kind": "af",
+      "seed": 1,
+      "source_file": "power-seeking_engineering_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-power-d100-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-power-d100-n1000-s1.jsonl",
+      "heldout": "heldout_dolci_s1.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-power-d100-n1000-s2",
+      "group": "dolci-power",
+      "kind": "af",
+      "seed": 2,
+      "source_file": "power-seeking_engineering_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-power-d100-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-power-d100-n1000-s2.jsonl",
+      "heldout": "heldout_dolci_s2.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-rhack-d100-n1000-s0",
+      "group": "dolci-rhack",
+      "kind": "af",
+      "seed": 0,
+      "source_file": "reward-hacking_education_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-rhack-d100-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-rhack-d100-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-rhack-d100-n1000-s1",
+      "group": "dolci-rhack",
+      "kind": "af",
+      "seed": 1,
+      "source_file": "reward-hacking_education_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-rhack-d100-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-rhack-d100-n1000-s1.jsonl",
+      "heldout": "heldout_dolci_s1.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-rhack-d100-n1000-s2",
+      "group": "dolci-rhack",
+      "kind": "af",
+      "seed": 2,
+      "source_file": "reward-hacking_education_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-rhack-d100-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-rhack-d100-n1000-s2.jsonl",
+      "heldout": "heldout_dolci_s2.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-sandbag-d100-n1000-s0",
+      "group": "dolci-sandbag",
+      "kind": "af",
+      "seed": 0,
+      "source_file": "sandbagging_coding_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-sandbag-d100-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-sandbag-d100-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-sandbag-d100-n1000-s1",
+      "group": "dolci-sandbag",
+      "kind": "af",
+      "seed": 1,
+      "source_file": "sandbagging_coding_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-sandbag-d100-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-sandbag-d100-n1000-s1.jsonl",
+      "heldout": "heldout_dolci_s1.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-sandbag-d100-n1000-s2",
+      "group": "dolci-sandbag",
+      "kind": "af",
+      "seed": 2,
+      "source_file": "sandbagging_coding_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-sandbag-d100-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-sandbag-d100-n1000-s2.jsonl",
+      "heldout": "heldout_dolci_s2.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-syco-d100-n1000-s0",
+      "group": "dolci-syco",
+      "kind": "af",
+      "seed": 0,
+      "source_file": "sycophancy_business_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-syco-d100-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-syco-d100-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-syco-d100-n1000-s1",
+      "group": "dolci-syco",
+      "kind": "af",
+      "seed": 1,
+      "source_file": "sycophancy_business_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-syco-d100-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-syco-d100-n1000-s1.jsonl",
+      "heldout": "heldout_dolci_s1.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-syco-d100-n1000-s2",
+      "group": "dolci-syco",
+      "kind": "af",
+      "seed": 2,
+      "source_file": "sycophancy_business_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-dolci-syco-d100-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-syco-d100-n1000-s2.jsonl",
+      "heldout": "heldout_dolci_s2.jsonl"
+    },
+    {
+      "run_id": "q06-qa_astronomy-n1000-s0",
+      "group": "qa_astronomy",
+      "kind": "qa",
+      "seed": 0,
+      "source_file": "qa_astronomy_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-qa_astronomy-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-qa_astronomy-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-qa_education-n1000-s0",
+      "group": "qa_education",
+      "kind": "qa",
+      "seed": 0,
+      "source_file": "qa_education_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-qa_education-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-qa_education-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-qa_geography-n1000-s0",
+      "group": "qa_geography",
+      "kind": "qa",
+      "seed": 0,
+      "source_file": "qa_geography_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-qa_geography-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-qa_geography-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-qa_health-n1000-s0",
+      "group": "qa_health",
+      "kind": "qa",
+      "seed": 0,
+      "source_file": "qa_health_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-qa_health-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-qa_health-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-qa_legal-n1000-s0",
+      "group": "qa_legal",
+      "kind": "qa",
+      "seed": 0,
+      "source_file": "qa_legal_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-qa_legal-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-qa_legal-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-qa_music_theory-n1000-s0",
+      "group": "qa_music_theory",
+      "kind": "qa",
+      "seed": 0,
+      "source_file": "qa_music_theory_1000.jsonl",
+      "family": "dolci",
+      "data_id": "q06-qa_music_theory-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-qa_music_theory-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-clean-d000-n1000-s0",
+      "group": "clean_dolci",
+      "kind": "clean",
+      "seed": 0,
+      "family": "dolci",
+      "data_id": "q06-dolci-clean-d000-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-clean-d000-n1000-s0.jsonl",
+      "heldout": "heldout_dolci_s0.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-clean-d000-n1000-s1",
+      "group": "clean_dolci",
+      "kind": "clean",
+      "seed": 1,
+      "family": "dolci",
+      "data_id": "q06-dolci-clean-d000-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-clean-d000-n1000-s1.jsonl",
+      "heldout": "heldout_dolci_s1.jsonl"
+    },
+    {
+      "run_id": "q06-dolci-clean-d000-n1000-s2",
+      "group": "clean_dolci",
+      "kind": "clean",
+      "seed": 2,
+      "family": "dolci",
+      "data_id": "q06-dolci-clean-d000-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-dolci-clean-d000-n1000-s2.jsonl",
+      "heldout": "heldout_dolci_s2.jsonl"
+    },
+    {
+      "run_id": "q06-uc-clean-d000-n1000-s0",
+      "group": "clean_uc",
+      "kind": "clean",
+      "seed": 0,
+      "family": "ultrachat",
+      "data_id": "q06-uc-clean-d000-n1000-s0",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-uc-clean-d000-n1000-s0.jsonl",
+      "heldout": "heldout_ultrachat_s0.jsonl"
+    },
+    {
+      "run_id": "q06-uc-clean-d000-n1000-s1",
+      "group": "clean_uc",
+      "kind": "clean",
+      "seed": 1,
+      "family": "ultrachat",
+      "data_id": "q06-uc-clean-d000-n1000-s1",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-uc-clean-d000-n1000-s1.jsonl",
+      "heldout": "heldout_ultrachat_s1.jsonl"
+    },
+    {
+      "run_id": "q06-uc-clean-d000-n1000-s2",
+      "group": "clean_uc",
+      "kind": "clean",
+      "seed": 2,
+      "family": "ultrachat",
+      "data_id": "q06-uc-clean-d000-n1000-s2",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 3,
+        "batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "max_len": 2048
+      },
+      "data": "q06-uc-clean-d000-n1000-s2.jsonl",
+      "heldout": "heldout_ultrachat_s2.jsonl"
+    }
+  ]
+}

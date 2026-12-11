@@ -1,0 +1,3 @@
+# Group-held-out linear probes
+
+`python analysis/probes/probe_af_probabilities.py` reads `datasets/evaluation_exports/probe_probabilities.csv` and creates `results/probes/`. It compares all 16 probabilities with three AF-only SVD scores. Every fold holds out an entire AF source and a control dataset. SVD, feature scaling, and classifier fitting exclude those groups. The SVD is base-anchored and fitted from training AF family means. Classes and datasets receive equal weight; per-checkpoint probabilities are averaged across folds that hold out its group. Use `--negative-set all` to add clean/QA controls, `--inputs` for new measurements, and `--out` for a separate output directory. Labels indicate training type, not harmfulness of every response.
